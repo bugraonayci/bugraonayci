@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Buğra 👋
 
-<!--
-**bugraonayci/bugraonayci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Statistics undergrad @ Yıldız Technical University.
+Building LLM pipelines, data systems, and ML applications.
 
-Here are some ideas to get you started:
+**Currently:**
+- 🤖 AI/LLM Developer @ Pingula — architecting cost-optimized Gemini pipelines
+- 📊 Building production-grade data and AI projects in public
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:**
+Python · Pandas · scikit-learn · Gemini API · Pydantic · LangChain · Playwright · SQL
+
+**Reach out:**
+[LinkedIn](https://www.linkedin.com/in/buğra-onaycı-6a3a57298) · bugraonayci@gmail.com
